@@ -18,3 +18,6 @@ Test url : http://test-solr.library.ucla.edu/solr/prrla/select?q=*%3A*&wt=json&i
 
 [Collections](http:/test-solr.library.ucla.edu/solr/prrla/select?q=*%3A*&rows=0&wt=json&indent=true&facet=true&facet.field=collectionName)
 
+[Types](http:/test-solr.library.ucla.edu/solr/prrla/select?q=*%3A*&rows=0&wt=json&indent=true&facet=true&facet.field=type_keyword)
+
+[Authors](http://test-solr.library.ucla.edu/solr/prrla/select?q=*%3A*&rows=0&wt=json&indent=true&facet=true&facet.field=creator_keyword)
