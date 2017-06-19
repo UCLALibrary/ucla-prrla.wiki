@@ -1,2 +1,952 @@
-h1. *Solr version: 4.10*
+<div id="main-content" class="wiki-content">
+
+**Solr version: 4.10**
+
+**Test  search/index url: [http://test-solr.library.ucla.edu/solr/prrla/select?q=*%3A*&wt=json&indent=true](http://test-solr.library.ucla.edu/solr/prrla/select?q=*%3A*&wt=json&indent=true)**
+
+**Search Results and Item View :**
+
+*   DC Elements can be 0 to unbounded
+*   <span style="color: rgb(255,0,0);">*  </span>Required for PRRLA project 
+
+<div class="table-wrap">
+
+<table class="wrapped fixed-table confluenceTable tablesorter tablesorter-default stickyTableHeaders" role="grid" style="padding: 0px;"><colgroup><col style="width: 113.0px;"><col style="width: 354.0px;"><col style="width: 219.0px;"><col style="width: 95.0px;"></colgroup>
+
+<thead class="tableFloatingHeaderOriginal">
+
+<tr role="row" class="tablesorter-headerRow">
+
+<th class="confluenceTh tablesorter-header sortableHeader tablesorter-headerUnSorted" data-column="0" tabindex="0" scope="col" role="columnheader" aria-disabled="false" unselectable="on" aria-sort="none" aria-label="Dublin Core elements: No sort applied, activate to apply an ascending sort" style="user-select: none;">
+
+<div class="tablesorter-header-inner">Dublin Core elements</div>
+
+</th>
+
+<th colspan="1" class="confluenceTh tablesorter-header sortableHeader tablesorter-headerUnSorted" data-column="1" tabindex="0" scope="col" role="columnheader" aria-disabled="false" unselectable="on" aria-sort="none" aria-label="example: No sort applied, activate to apply an ascending sort" style="user-select: none;">
+
+<div class="tablesorter-header-inner">example</div>
+
+</th>
+
+<th class="confluenceTh tablesorter-header sortableHeader tablesorter-headerUnSorted" data-column="2" tabindex="0" scope="col" role="columnheader" aria-disabled="false" unselectable="on" aria-sort="none" aria-label="solr document: No sort applied, activate to apply an ascending sort" style="user-select: none;">
+
+<div class="tablesorter-header-inner">solr document</div>
+
+</th>
+
+<th class="confluenceTh tablesorter-header sortableHeader tablesorter-headerUnSorted" data-column="3" tabindex="0" scope="col" role="columnheader" aria-disabled="false" unselectable="on" aria-sort="none" aria-label="UI elements: No sort applied, activate to apply an ascending sort" style="user-select: none;">
+
+<div class="tablesorter-header-inner">UI elements</div>
+
+</th>
+
+</tr>
+
+</thead>
+
+<thead class="tableFloatingHeader" style="display: none;">
+
+<tr role="row" class="tablesorter-headerRow">
+
+<th class="confluenceTh tablesorter-header sortableHeader tablesorter-headerUnSorted" data-column="0" tabindex="0" scope="col" role="columnheader" aria-disabled="false" unselectable="on" aria-sort="none" aria-label="Dublin Core elements: No sort applied, activate to apply an ascending sort" style="user-select: none;">
+
+<div class="tablesorter-header-inner">Dublin Core elements</div>
+
+</th>
+
+<th colspan="1" class="confluenceTh tablesorter-header sortableHeader tablesorter-headerUnSorted" data-column="1" tabindex="0" scope="col" role="columnheader" aria-disabled="false" unselectable="on" aria-sort="none" aria-label="example: No sort applied, activate to apply an ascending sort" style="user-select: none;">
+
+<div class="tablesorter-header-inner">example</div>
+
+</th>
+
+<th class="confluenceTh tablesorter-header sortableHeader tablesorter-headerUnSorted" data-column="2" tabindex="0" scope="col" role="columnheader" aria-disabled="false" unselectable="on" aria-sort="none" aria-label="solr document: No sort applied, activate to apply an ascending sort" style="user-select: none;">
+
+<div class="tablesorter-header-inner">solr document</div>
+
+</th>
+
+<th class="confluenceTh tablesorter-header sortableHeader tablesorter-headerUnSorted" data-column="3" tabindex="0" scope="col" role="columnheader" aria-disabled="false" unselectable="on" aria-sort="none" aria-label="UI elements: No sort applied, activate to apply an ascending sort" style="user-select: none;">
+
+<div class="tablesorter-header-inner">UI elements</div>
+
+</th>
+
+</tr>
+
+</thead>
+
+<tbody aria-live="polite" aria-relevant="all">
+
+<tr role="row">
+
+<td class="confluenceTd"><span style="color: rgb(26,26,166);">title<span style="color: rgb(255,0,0);">*</span></span></td>
+
+<td colspan="1" class="confluenceTd">
+
+<div class="content-wrapper">
+
+<div class="code panel pdl conf-macro output-block" data-hasbody="true" data-macro-name="code" style="border-width: 1px;">
+
+<div class="codeContent panelContent pdl">
+
+<div>
+
+<div id="highlighter_988894" class="syntaxhighlighter sh-confluence nogutter  java">
+
+<div class="toolbar"><span>[?](#)</span></div>
+
+<table border="0" cellpadding="0" cellspacing="0">
+
+<tbody>
+
+<tr>
+
+<td class="code">
+
+<div class="container" title="Hint: double-click to select code">
+
+<div class="line number1 index0 alt2">`<dc:title>And that ain't all</dc:title>`</div>
+
+<div class="line number3 index2 alt2">`<dc:title>There are times, there are times, when I feel so glad [first line]</dc:title>`</div>
+
+<div class="line number5 index4 alt2">`<dc:title>She``'s got a pair of lips that ask for lovin'` `[first line of chorus]</dc:title>`</div>
+
+</div>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</td>
+
+<td class="confluenceTd">title_keyword</td>
+
+<td class="confluenceTd">Title (indexed)</td>
+
+</tr>
+
+<tr role="row">
+
+<td class="confluenceTd"><span style="color: rgb(26,26,166);">creator<span style="color: rgb(255,0,0);">*</span></span></td>
+
+<td colspan="1" class="confluenceTd">
+
+<div class="content-wrapper">
+
+<div class="code panel pdl conf-macro output-block" data-hasbody="true" data-macro-name="code" style="border-width: 1px;">
+
+<div class="codeContent panelContent pdl">
+
+<div>
+
+<div id="highlighter_508974" class="syntaxhighlighter sh-confluence nogutter  java">
+
+<div class="toolbar"><span>[?](#)</span></div>
+
+<table border="0" cellpadding="0" cellspacing="0">
+
+<tbody>
+
+<tr>
+
+<td class="code">
+
+<div class="container" title="Hint: double-click to select code">
+
+<div class="line number1 index0 alt2">`<dc:creator>Stept, Sammy [composer]</dc:creator>`</div>
+
+<div class="line number3 index2 alt2">`<dc:creator>Green, Bud [lyricist]</dc:creator>`</div>
+
+</div>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</td>
+
+<td class="confluenceTd">creator_keyword</td>
+
+<td class="confluenceTd">
+
+Author
+
+(indexed)
+
+</td>
+
+</tr>
+
+<tr role="row">
+
+<td class="confluenceTd"><span style="color: rgb(26,26,166);">subject</span></td>
+
+<td colspan="1" class="confluenceTd">
+
+<div class="content-wrapper">
+
+<div class="code panel pdl conf-macro output-block" data-hasbody="true" data-macro-name="code" style="border-width: 1px;">
+
+<div class="codeContent panelContent pdl">
+
+<div>
+
+<div id="highlighter_642724" class="syntaxhighlighter sh-confluence nogutter  java">
+
+<div class="toolbar"><span>[?](#)</span></div>
+
+<table border="0" cellpadding="0" cellspacing="0">
+
+<tbody>
+
+<tr>
+
+<td class="code">
+
+<div class="container" title="Hint: double-click to select code">
+
+<div class="line number1 index0 alt2">`<dc:subject>Portraits</dc:subject>`</div>
+
+</div>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</td>
+
+<td class="confluenceTd">subject_keyword</td>
+
+<td class="confluenceTd">Subject</td>
+
+</tr>
+
+<tr role="row">
+
+<td colspan="1" class="confluenceTd"><span style="color: rgb(26,26,166);">description</span></td>
+
+<td colspan="1" class="confluenceTd">
+
+<div class="content-wrapper">
+
+<div class="code panel pdl conf-macro output-block" data-hasbody="true" data-macro-name="code" style="border-width: 1px;">
+
+<div class="codeContent panelContent pdl">
+
+<div>
+
+<div id="highlighter_641411" class="syntaxhighlighter sh-confluence nogutter  java">
+
+<div class="toolbar"><span>[?](#)</span></div>
+
+<table border="0" cellpadding="0" cellspacing="0">
+
+<tbody>
+
+<tr>
+
+<td class="code">
+
+<div class="container" title="Hint: double-click to select code">
+
+<div class="line number1 index0 alt2">`<dc:description>Portrait of Sophie Tucker (?) on cover. Portrait of Wellington Cross on cover. </dc:description>`</div>
+
+<div class="line number3 index2 alt2">`<dc:description>Moderato [tempo]</dc:description>`</div>
+
+<div class="line number5 index4 alt2">`<dc:description>E flat Major [key]</dc:description>`</div>
+
+</div>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</td>
+
+<td colspan="1" class="confluenceTd">description_keyword</td>
+
+<td colspan="1" class="confluenceTd">Description</td>
+
+</tr>
+
+<tr role="row">
+
+<td colspan="1" class="confluenceTd"><span style="color: rgb(26,26,166);">publisher</span></td>
+
+<td colspan="1" class="confluenceTd">
+
+<div class="content-wrapper">
+
+<div class="code panel pdl conf-macro output-block" data-hasbody="true" data-macro-name="code" style="border-width: 1px;">
+
+<div class="codeContent panelContent pdl">
+
+<div>
+
+<div id="highlighter_492332" class="syntaxhighlighter sh-confluence nogutter  java">
+
+<div class="toolbar"><span>[?](#)</span></div>
+
+<table border="0" cellpadding="0" cellspacing="0">
+
+<tbody>
+
+<tr>
+
+<td class="code">
+
+<div class="container" title="Hint: double-click to select code">
+
+<div class="line number1 index0 alt2">`<dc:publisher>New York : Al. Piantadosi &amp; Co.</dc:publisher>`</div>
+
+</div>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</td>
+
+<td colspan="1" class="confluenceTd">publisher_keyword</td>
+
+<td colspan="1" class="confluenceTd">Publisher</td>
+
+</tr>
+
+<tr role="row">
+
+<td colspan="1" class="confluenceTd"><span style="color: rgb(26,26,166);">contributor</span></td>
+
+<td colspan="1" class="confluenceTd">contributor_keyword</td>
+
+<td colspan="1" class="confluenceTd">Contributor</td>
+
+</tr>
+
+<tr role="row">
+
+<td colspan="1" class="confluenceTd"><span style="color: rgb(26,26,166);">date<span style="color: rgb(255,0,0);">*</span></span></td>
+
+<td colspan="1" class="confluenceTd">
+
+<div class="content-wrapper">
+
+will be normalized to convert year format
+
+<div class="code panel pdl conf-macro output-block" data-hasbody="true" data-macro-name="code" style="border-width: 1px;">
+
+<div class="codeContent panelContent pdl">
+
+<div>
+
+<div id="highlighter_818914" class="syntaxhighlighter sh-confluence nogutter  java">
+
+<div class="toolbar"><span>[?](#)</span></div>
+
+<table border="0" cellpadding="0" cellspacing="0">
+
+<tbody>
+
+<tr>
+
+<td class="code">
+
+<div class="container" title="Hint: double-click to select code">
+
+<div class="line number1 index0 alt2">`<dc:date>``1998``-``02``-``16``</dc:date>`</div>
+
+</div>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</td>
+
+<td colspan="1" class="confluenceTd">date_keyword</td>
+
+<td colspan="1" class="confluenceTd">
+
+Date (year format)
+
+(indexed)
+
+</td>
+
+</tr>
+
+<tr role="row">
+
+<td colspan="1" class="confluenceTd"><span style="color: rgb(26,26,166);">type</span></td>
+
+<td colspan="1" class="confluenceTd">type_keyword</td>
+
+<td colspan="1" class="confluenceTd">_<span style="color: rgb(0,128,128);">Type</span>_</td>
+
+</tr>
+
+<tr role="row">
+
+<td colspan="1" class="confluenceTd"><span style="color: rgb(26,26,166);">format</span></td>
+
+<td colspan="1" class="confluenceTd">format_keyword</td>
+
+<td colspan="1" class="confluenceTd"><span style="color: rgb(0,128,128);">_Format_</span></td>
+
+</tr>
+
+<tr role="row">
+
+<td colspan="1" class="confluenceTd"><span style="color: rgb(26,26,166);">identifier</span></td>
+
+<td colspan="1" class="confluenceTd">
+
+<div class="content-wrapper">
+
+<div class="code panel pdl conf-macro output-block" data-hasbody="true" data-macro-name="code" style="border-width: 1px;">
+
+<div class="codeContent panelContent pdl">
+
+<div>
+
+<div id="highlighter_180942" class="syntaxhighlighter sh-confluence nogutter  java">
+
+<div class="toolbar"><span>[?](#)</span></div>
+
+<table border="0" cellpadding="0" cellspacing="0">
+
+<tbody>
+
+<tr>
+
+<td class="code">
+
+<div class="container" title="Hint: double-click to select code">
+
+<div class="line number1 index0 alt2">`<dc:identifier>http:``//digital.library.ucla.edu/apam/librarian?ITEMID=ACAND</dc:identifier>`</div>
+
+<div class="line number3 index2 alt2">`<dc:identifier>http:``//digital.library.ucla.edu/apam/librarian?ITEMID=ACAND</dc:identifier>`</div>
+
+</div>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</td>
+
+<td colspan="1" class="confluenceTd">identifier_keyword</td>
+
+<td colspan="1" class="confluenceTd">
+
+Identifier
+
+External Links
+
+View Item at link
+
+</td>
+
+</tr>
+
+<tr role="row">
+
+<td colspan="1" class="confluenceTd"><span style="color: rgb(26,26,166);">source</span></td>
+
+<td colspan="1" class="confluenceTd">
+
+<div class="content-wrapper">
+
+<div class="code panel pdl conf-macro output-block" data-hasbody="true" data-macro-name="code" style="border-width: 1px;">
+
+<div class="codeContent panelContent pdl">
+
+<div>
+
+<div id="highlighter_157253" class="syntaxhighlighter sh-confluence nogutter  java">
+
+<div class="toolbar"><span>[?](#)</span></div>
+
+<table border="0" cellpadding="0" cellspacing="0">
+
+<tbody>
+
+<tr>
+
+<td class="code">
+
+<div class="container" title="Hint: double-click to select code">
+
+<div class="line number1 index0 alt2">`<dc:source>SX157106, NS BOX` `7``</dc:source>`</div>
+
+</div>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</td>
+
+<td colspan="1" class="confluenceTd">source_keyword</td>
+
+<td colspan="1" class="confluenceTd">Source</td>
+
+</tr>
+
+<tr role="row">
+
+<td colspan="1" class="confluenceTd"><span style="color: rgb(26,26,166);">language</span></td>
+
+<td colspan="1" class="confluenceTd">
+
+<div class="content-wrapper">
+
+<div class="code panel pdl conf-macro output-block" data-hasbody="true" data-macro-name="code" style="border-width: 1px;">
+
+<div class="codeContent panelContent pdl">
+
+<div>
+
+<div id="highlighter_921617" class="syntaxhighlighter sh-confluence nogutter  java">
+
+<div class="toolbar"><span>[?](#)</span></div>
+
+<table border="0" cellpadding="0" cellspacing="0">
+
+<tbody>
+
+<tr>
+
+<td class="code">
+
+<div class="container" title="Hint: double-click to select code">
+
+<div class="line number1 index0 alt2">`<dc:language>English</dc:language>`</div>
+
+</div>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</td>
+
+<td colspan="1" class="confluenceTd">language_keyword</td>
+
+<td colspan="1" class="confluenceTd">Language</td>
+
+</tr>
+
+<tr role="row">
+
+<td colspan="1" class="confluenceTd"><span style="color: rgb(26,26,166);">relation</span></td>
+
+<td colspan="1" class="confluenceTd">relation_keyword</td>
+
+<td colspan="1" class="confluenceTd"><span style="color: rgb(0,128,128);">_Relation_</span></td>
+
+</tr>
+
+<tr role="row">
+
+<td colspan="1" class="confluenceTd"><span style="color: rgb(26,26,166);">coverage</span></td>
+
+<td colspan="1" class="confluenceTd">coverage_keyword</td>
+
+<td colspan="1" class="confluenceTd">_<span style="color: rgb(0,128,128);">Coverage</span>_</td>
+
+</tr>
+
+<tr role="row">
+
+<td colspan="1" class="confluenceTd"><span style="color: rgb(26,26,166);">rights</span></td>
+
+<td colspan="1" class="confluenceTd">
+
+<div class="content-wrapper">
+
+<div class="code panel pdl conf-macro output-block" data-hasbody="true" data-macro-name="code" style="border-width: 1px;">
+
+<div class="codeContent panelContent pdl">
+
+<div>
+
+<div id="highlighter_747891" class="syntaxhighlighter sh-confluence nogutter  java">
+
+<div class="toolbar"><span>[?](#)</span></div>
+
+<table border="0" cellpadding="0" cellspacing="0">
+
+<tbody>
+
+<tr>
+
+<td class="code">
+
+<div class="container" title="Hint: double-click to select code">
+
+<div class="line number1 index0 alt2">`<dc:rights>UCLA Library</dc:rights>`</div>
+
+</div>
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</td>
+
+<td colspan="1" class="confluenceTd">rights_keyword</td>
+
+<td colspan="1" class="confluenceTd">Rights</td>
+
+</tr>
+
+<tr role="row">
+
+<td colspan="1" class="confluenceTd">
+
+institutionKey
+
+institutionName
+
+</td>
+
+<td colspan="1" class="confluenceTd">
+
+Institution
+
+(indexed)
+
+</td>
+
+</tr>
+
+<tr role="row">
+
+<td colspan="1" class="confluenceTd">
+
+collectionKey
+
+collectionName
+
+</td>
+
+<td colspan="1" class="confluenceTd">
+
+Collection
+
+(indexed)
+
+</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+<span style="color: rgb(0,128,128);">All the dublin core elements will be available in full Item Record view.</span>
+
+<span style="color: rgb(0,128,128);">  
+</span>
+
+**Facets:**
+
+<div class="table-wrap">
+
+<table class="relative-table wrapped confluenceTable tablesorter tablesorter-default stickyTableHeaders" style="width: 58.1498%; padding: 0px;" role="grid"><colgroup><col style="width: 13.7906%;"><col style="width: 61.5721%;"><col style="width: 11.9454%;"><col style="width: 12.5281%;"></colgroup>
+
+<thead class="tableFloatingHeaderOriginal">
+
+<tr role="row" class="tablesorter-headerRow">
+
+<th class="confluenceTh tablesorter-header sortableHeader tablesorter-headerUnSorted" data-column="0" tabindex="0" scope="col" role="columnheader" aria-disabled="false" unselectable="on" aria-sort="none" aria-label="dc element: No sort applied, activate to apply an ascending sort" style="user-select: none;">
+
+<div class="tablesorter-header-inner">dc element</div>
+
+</th>
+
+<th class="confluenceTh tablesorter-header sortableHeader tablesorter-headerUnSorted" data-column="1" tabindex="0" scope="col" role="columnheader" aria-disabled="false" unselectable="on" aria-sort="none" aria-label="notes: No sort applied, activate to apply an ascending sort" style="user-select: none;">
+
+<div class="tablesorter-header-inner">notes</div>
+
+</th>
+
+<th colspan="1" class="confluenceTh tablesorter-header sortableHeader tablesorter-headerUnSorted" data-column="2" tabindex="0" scope="col" role="columnheader" aria-disabled="false" unselectable="on" aria-sort="none" aria-label="solr field: No sort applied, activate to apply an ascending sort" style="user-select: none;">
+
+<div class="tablesorter-header-inner">solr field</div>
+
+</th>
+
+<th class="confluenceTh tablesorter-header sortableHeader tablesorter-headerUnSorted" data-column="3" tabindex="0" scope="col" role="columnheader" aria-disabled="false" unselectable="on" aria-sort="none" aria-label="UI: No sort applied, activate to apply an ascending sort" style="user-select: none;">
+
+<div class="tablesorter-header-inner">UI</div>
+
+</th>
+
+</tr>
+
+</thead>
+
+<thead class="tableFloatingHeader" style="display: none;">
+
+<tr role="row" class="tablesorter-headerRow">
+
+<th class="confluenceTh tablesorter-header sortableHeader tablesorter-headerUnSorted" data-column="0" tabindex="0" scope="col" role="columnheader" aria-disabled="false" unselectable="on" aria-sort="none" aria-label="dc element: No sort applied, activate to apply an ascending sort" style="user-select: none;">
+
+<div class="tablesorter-header-inner">dc element</div>
+
+</th>
+
+<th class="confluenceTh tablesorter-header sortableHeader tablesorter-headerUnSorted" data-column="1" tabindex="0" scope="col" role="columnheader" aria-disabled="false" unselectable="on" aria-sort="none" aria-label="notes: No sort applied, activate to apply an ascending sort" style="user-select: none;">
+
+<div class="tablesorter-header-inner">notes</div>
+
+</th>
+
+<th colspan="1" class="confluenceTh tablesorter-header sortableHeader tablesorter-headerUnSorted" data-column="2" tabindex="0" scope="col" role="columnheader" aria-disabled="false" unselectable="on" aria-sort="none" aria-label="solr field: No sort applied, activate to apply an ascending sort" style="user-select: none;">
+
+<div class="tablesorter-header-inner">solr field</div>
+
+</th>
+
+<th class="confluenceTh tablesorter-header sortableHeader tablesorter-headerUnSorted" data-column="3" tabindex="0" scope="col" role="columnheader" aria-disabled="false" unselectable="on" aria-sort="none" aria-label="UI: No sort applied, activate to apply an ascending sort" style="user-select: none;">
+
+<div class="tablesorter-header-inner">UI</div>
+
+</th>
+
+</tr>
+
+</thead>
+
+<tbody aria-live="polite" aria-relevant="all">
+
+<tr role="row">
+
+<td colspan="1" class="confluenceTd">set name in the OAI Request. not sure how to map for resourcesync records</td>
+
+<td colspan="1" class="confluenceTd">collections</td>
+
+<td colspan="1" class="confluenceTd">Collection</td>
+
+</tr>
+
+<tr role="row">
+
+<td colspan="1" class="confluenceTd">Prrla member institution</td>
+
+<td colspan="1" class="confluenceTd">institutions</td>
+
+<td colspan="1" class="confluenceTd">Institution</td>
+
+</tr>
+
+<tr role="row">
+
+<td colspan="1" class="confluenceTd">dc.creator</td>
+
+<td colspan="1" class="confluenceTd">authors</td>
+
+<td colspan="1" class="confluenceTd">Authors</td>
+
+</tr>
+
+<tr role="row">
+
+<td colspan="1" class="confluenceTd">dc.type</td>
+
+<td colspan="1" class="confluenceTd">types</td>
+
+<td colspan="1" class="confluenceTd">Item Type</td>
+
+</tr>
+
+<tr role="row">
+
+<td colspan="1" class="confluenceTd">
+
+dc.date
+
+</td>
+
+<td colspan="1" class="confluenceTd">normalized dates first and then do the decade extraction in Solr , look at sheetmusic solr schema.xml</td>
+
+<td colspan="1" class="confluenceTd">decade</td>
+
+<td colspan="1" class="confluenceTd">decade</td>
+
+</tr>
+
+</tbody>
+
+</table>
+
+</div>
+
+**Missing UI Elements in DC**
+
+1.  **Collection<span style="color: rgb(255,0,0);">*</span>**
+2.  **Institution<span style="color: rgb(255,0,0);">*</span>**
+3.  **Alternate Title**
+4.  **Alternative Title**
+5.  **Abstract**
+6.  **First Line**
+7.  **Decade facet**
+
+**Other Solr fields**
+
+*   **id**
+*   **thumbnailExists (its a true or false flag)**
+*   **fileName**  
+
+<span style="color: rgb(0,51,102);">_**Thumbnails will be harvested, if member institution provide repository url.**_</span>
+
+<span style="color: rgb(0,51,102);"></span>
+
+</div>
 
