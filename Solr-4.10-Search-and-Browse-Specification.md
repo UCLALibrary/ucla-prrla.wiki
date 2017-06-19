@@ -16,7 +16,7 @@ Test url : http://test-solr.library.ucla.edu/solr/prrla/select?q=*%3A*&wt=json&i
 
 #### Search
 
-http://t-w-solr410master01.library.ucla.edu/solr/prrla/select?q=love&wt=json&indent=true
+http://test-solr.library.ucla.edu/solr/prrla/select?q=love&wt=json&indent=true
 
 #### Browse
 
@@ -31,4 +31,4 @@ http://t-w-solr410master01.library.ucla.edu/solr/prrla/select?q=love&wt=json&ind
 
 ### View Item Record
 
-http://t-w-solr410master01.library.ucla.edu/solr/prrla/select?q=id%3Aoai_3Alibrary.ucla.edu_3Asheetmusic_2FSX102871.xml&wt=json&indent=true
+http://test-solr.library.ucla.edu/solr/prrla/select?q=id%3Aoai_3Alibrary.ucla.edu_3Asheetmusic_2FSX102871.xml&wt=json&indent=true
