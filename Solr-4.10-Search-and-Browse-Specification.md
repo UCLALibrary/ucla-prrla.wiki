@@ -7,10 +7,16 @@
 
  [Solr 4.10 tutorial](https://lucene.apache.org/solr/4_10_0/tutorial.html)
 
+ [Solr Query Syntax](https://wiki.apache.org/solr/SolrQuerySyntax)
+
+
+
 # Search URL
 Test url : http://test-solr.library.ucla.edu/solr/prrla/select?q=*%3A*&wt=json&indent=true
 
 #### Search
+
+http://t-w-solr410master01.library.ucla.edu/solr/prrla/select?q=love&wt=json&indent=true
 
 #### Browse
 
