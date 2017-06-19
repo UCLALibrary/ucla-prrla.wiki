@@ -1,4 +1,4 @@
-Solr version  4.10
+## Solr version  4.10
 
 
 ### Resources
