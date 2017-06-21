@@ -7,8 +7,8 @@ The Test url to query prrla data is
 * DC elements can be 0 to unbounded.
 * Required elements will be highlighted in bold 
 
-Dublin Core elements|sample metadata|solr document fields
---------|-----|-----------
-`$repository`|`FedoraRepository`|A PHP object representation of the Fedora repository itself.
-`$object`|`FedoraObject`|A generic Fedora object.
-`$datastream`|`FedoraDatastream`|A generic Fedora object datastream.
+Dublin Core elements|sample metadata|solr document fields|UI Elements
+--------|-----|-----|-----------
+`$repository`|`FedoraRepository`|A PHP object representation of the Fedora repository itself.|test
+`$object`|`FedoraObject`|A generic Fedora object.|test
+`$datastream`|`FedoraDatastream`|A generic Fedora object datastream.|test
