@@ -10,3 +10,5 @@ The Test url to query prrla data is
 Dublin Core elements|sample metadata|solr document fields|UI Elements
 --------|-----|-----|-----------
 title*|`<dc:title>And that ain't all</dc:title><dc:title>There are times, there are times, when I feel so glad [first line</dc:title><dc:title>She's got a pair of lips that ask for lovin' [first line of chorus]</dc:title>`|title_keyword|Title
+creator*|`<dc:creator>Stept, Sammy [composer]</dc:creator><dc:creator>Green, Bud [lyricist]</dc:creator>`|creator_keyword|Author
+
