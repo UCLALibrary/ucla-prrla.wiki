@@ -9,6 +9,10 @@ The Test url to query prrla data is
 
 Dublin Core elements|sample metadata|solr document fields|UI Elements
 --------|-----|-----|-----------
-`$repository`|`FedoraRepository`|A PHP object representation of the Fedora repository itself.|test
-`$object`|`FedoraObject`|A generic Fedora object.|test
-`$datastream`|`FedoraDatastream`|A generic Fedora object datastream.|test
+title*|`
+<dc:title>And that ain't all</dc:title>
+    
+<dc:title>There are times, there are times, when I feel so glad [first line]</dc:title>
+    
+<dc:title>She's got a pair of lips that ask for lovin' [first line of chorus]</dc:title>
+`|title_keyword|Title
