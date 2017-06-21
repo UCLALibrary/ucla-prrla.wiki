@@ -9,10 +9,6 @@ The Test url to query prrla data is
 
 Dublin Core elements|sample metadata|solr document fields|UI Elements
 --------|-----|-----|-----------
-title*|`
-<dc:title>And that ain't all</dc:title>
-    
-<dc:title>There are times, there are times, when I feel so glad [first line]</dc:title>
-    
-<dc:title>She's got a pair of lips that ask for lovin' [first line of chorus]</dc:title>
-`|title_keyword|Title
+title*|`<dc:title>And that ain't all</dc:title>    
+<dc:title>There are times, there are times, when I feel so glad [first line]</dc:title>    
+<dc:title>She's got a pair of lips that ask for lovin' [first line of chorus]</dc:title>`|title_keyword|Title
