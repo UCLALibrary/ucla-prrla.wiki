@@ -26,3 +26,9 @@ coverage|`<dc:coverage>Vancouver (B.C.)</dc:coverage>`|coverage_keyword|Coverage
 rights|`<dc:rights>Material in public domain. No restrictions on use.</dc:rights>`|rights_keyword|Rights
 n/a|n/a|institutionName|Institution Name
 n/a|n/a|collectionName|Collection Name
+
+***
+
+All the Dublin core elements will be displayed on the View Item Record Page
+
+***
