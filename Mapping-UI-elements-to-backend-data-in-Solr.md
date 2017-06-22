@@ -24,5 +24,5 @@ language|`<dc:language>English</dc:language>`|language_keyword|Language
 relation|`<dc:relation>Events</dc:relation>`|relation_keyword|Relation
 coverage|`<dc:coverage>Vancouver (B.C.)</dc:coverage>`|coverage_keyword|Coverage
 rights|`<dc:rights>Material in public domain. No restrictions on use.</dc:rights>`|rights_keyword|Rights
-||institutionName|Institution Name
-||collectionName|Collection Name
+ | |institutionName|Institution Name
+ | |collectionName|Collection Name
