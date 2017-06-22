@@ -32,3 +32,14 @@ n/a|n/a|collectionName|Collection Name
 All the Dublin core elements will be displayed on the View Item Record Page
 
 ***
+
+### Facets / Browse
+
+Dublin Core elements|notes|solr document fields|UI Elements
+--------|-----|-----|-----------
+n/a|OAI-PMH Set name|collectionName|Collections
+n/a|PRRLA member institution|institutionName|Institutions
+dc.creator| Need to verify with the metadata advisers|creator_keyword|Authors
+dc.type|Need to verify with the metadata advisers|type_keyword|Types
+dc.date|normalized dates to decades in Solr|decade|Decade
+
