@@ -43,3 +43,19 @@ dc.creator| Need to verify with the metadata advisers|creator_keyword|Authors
 dc.type|Need to verify with the metadata advisers|type_keyword|Types
 dc.date|normalized dates to decades in Solr|decade|Decade
 
+Missing UI Elements in DC
+* Collection*
+* Institution*
+* Alternate Title
+* Alternative Title
+* Abstract
+* First Line
+* Decade facet
+* Other Solr fields
+* id
+* thumbnailExists (its a true or false flag)
+* fileName
+
+
+Thumbnails will be harvested, if member institution provide repository url.
+
