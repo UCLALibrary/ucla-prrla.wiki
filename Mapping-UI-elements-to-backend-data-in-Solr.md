@@ -19,3 +19,10 @@ date*|`<dc:date>1913</dc:date>`|date_keyword|Date
 type|`<dc:type>StillImage</dc:type>`|type_keyword|Type
 format|`image/tif`|format_keyword|Format
 identifier|`<dc:identifier>http://ark.cdlib.org/ark:/13030/hb00000792</dc:identifier><dc:identifier>8020-1-a.jp2</dc:identifier>`|identifier_keyword|Identifier,URL
+source|`<dc:source>Magazine</dc:source>`|source_keyword|Source
+language|`<dc:language>English</dc:language>`|language_keyword|Language
+relation|`<dc:relation>Events</dc:relation>`|relation_keyword|Relation
+coverage|`<dc:coverage>Vancouver (B.C.)</dc:coverage>`|coverage_keyword|Coverage
+rights|`<dc:rights>Material in public domain. No restrictions on use.</dc:rights>`|rights_keyword|Rights
+||institutionName|Institution Name
+||collectionName|Collection Name
