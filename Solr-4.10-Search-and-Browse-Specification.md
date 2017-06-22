@@ -29,6 +29,10 @@ http://test-solr.library.ucla.edu/solr/prrla/select?q=love&wt=json&indent=true
 
 [Authors](http://test-solr.library.ucla.edu/solr/prrla/select?q=*%3A*&rows=0&wt=json&indent=true&facet=true&facet.field=creator_keyword)
 
+[Decade](http://test-solr.library.ucla.edu/solr/prrla/select?q=*%3A*&rows=0&wt=json&indent=true&facet=true&facet.field=decade)
+
+
+
 ### View Item Record
 
 http://test-solr.library.ucla.edu/solr/prrla/select?q=id%3Aoai_3Alibrary.ucla.edu_3Asheetmusic_2FSX102871.xml&wt=json&indent=true
