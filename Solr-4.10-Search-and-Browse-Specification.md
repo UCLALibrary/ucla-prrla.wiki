@@ -12,7 +12,7 @@
 
 
 ### Search URL
-Test url to return results for search result page with data for the left facet fields : http://testsolr.library.ucla.edu/solr/prrla/selectq=*%3A*&wt=json&indent=true&facet=true&facet.field=institutionName&facet.field=collectionName&facet.field=type_keyword&facet.field=creator_keyword&facet.field=decade
+Test url to return results for search result page with data for the left facet fields : http://test-solr.library.ucla.edu/solr/prrla/select?q=*%3A*&wt=json&indent=true&facet=true&facet.field=institutionName&facet.field=collectionName&facet.field=type_keyword&facet.field=creator_keyword&facet.field=decade
 
 #### Search
 
