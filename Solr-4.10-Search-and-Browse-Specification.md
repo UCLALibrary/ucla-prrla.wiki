@@ -40,7 +40,8 @@ http://test-solr.library.ucla.edu/solr/prrla/select?q=id%3Aoai_3Alibrary.ucla.ed
 ### More examples
 
 1. institutiton name link in the list under Institution facet column on the left side of the page on the search results page or for individual members on the Institutions Page
-   [University of Auckland](http://test-solr.library.ucla.edu/solr/prrla/select?q=*:*&fq=institutionName:%22University%20of%20Auckland%22&wt=json&indent=true&facet=true&facet.field=collectionName&facet.field=institutionName&facet.field=decade&facet.field=type_keyword&facet.field=creator_keyword&facet.mincount=1&facet.limit=-1&facet.sort=count)
+   
+    [University of Auckland](http://test-solr.library.ucla.edu/solr/prrla/select?q=*:*&fq=institutionName:%22University%20of%20Auckland%22&wt=json&indent=true&facet=true&facet.field=collectionName&facet.field=institutionName&facet.field=decade&facet.field=type_keyword&facet.field=creator_keyword&facet.mincount=1&facet.limit=-1&facet.sort=count)
 
 2.  Collection Name link in list under the Collections facet on Search Results page  or for individual titles under the collections page
 
@@ -49,7 +50,7 @@ http://test-solr.library.ucla.edu/solr/prrla/select?q=id%3Aoai_3Alibrary.ucla.ed
 
 3. Author link under  facet Authors
 
-[Smith, Harry B. [lyricist]](http://test-solr.library.ucla.edu/solr/prrla/select?q=*%3A*&fq=creator_keyword:%22Smith,%20Harry%20B.%20[lyricist]%22&wt=json&indent=true&facet=true&facet.field=creator_keyword&facet.field=institutionName&facet.field=collectionName&facet.field=decade&facet.field=type_keyword&facet.sort=count&facet.mincount=1&facet.limit=-1)
+    [Smith, Harry B. [lyricist]](http://test-solr.library.ucla.edu/solr/prrla/select?q=*%3A*&fq=creator_keyword:%22Smith,%20Harry%20B.%20[lyricist]%22&wt=json&indent=true&facet=true&facet.field=creator_keyword&facet.field=institutionName&facet.field=collectionName&facet.field=decade&facet.field=type_keyword&facet.sort=count&facet.mincount=1&facet.limit=-1)
      
     
     
