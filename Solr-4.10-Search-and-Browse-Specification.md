@@ -51,6 +51,40 @@ http://test-solr.library.ucla.edu/solr/prrla/select?q=id%3Aoai_3Alibrary.ucla.ed
 3. Author link under  facet Authors
 
     [Smith, Harry B. [lyricist]](http://test-solr.library.ucla.edu/solr/prrla/select?q=*%3A*&fq=creator_keyword:%22Smith,%20Harry%20B.%20[lyricist]%22&wt=json&indent=true&facet=true&facet.field=creator_keyword&facet.field=institutionName&facet.field=collectionName&facet.field=decade&facet.field=type_keyword&facet.sort=count&facet.mincount=1&facet.limit=-1)
+
+New fields added to solr for corresponding columns in https://docs.google.com/spreadsheets/d/1cAxYjP10QGlcVPkhvT8SiKZcZ0dmjH056jb-rVUHswc/edit#gid=0
+
+* prrla_member_title
+* prrla_member_description
+* prrla_member_location 
+* prrla_member_email
+* prrla_member_phone
+* prrla_member_website
+* prrla_member_latitude
+* prrla_member_longitude
      
+To get the collection Names for the page that displays above info, simply use following query:
+
+ q=institutionName:"prrla_member_title"&rows=-1&facet=true&facet.field=collectioName&facet.sort=count&facet.mincount=1&facet.limit=-1
+
+### Sorting
+
+Relevancy 
+
+By default solr returns results sorted by relevancy
+
+title
+
+"&sort=first_title asc" for ascending
+"&sort=first_title desc" for descending
+
+date
+"&sort=decade asc" for ascending
+"&sort=decade desc" for descending
+
+
+
+
+
     
     
