@@ -52,6 +52,8 @@ http://test-solr.library.ucla.edu/solr/prrla/select?q=id%3Aoai_3Alibrary.ucla.ed
 
     [Smith, Harry B. [lyricist]](http://test-solr.library.ucla.edu/solr/prrla/select?q=*%3A*&fq=creator_keyword:%22Smith,%20Harry%20B.%20[lyricist]%22&wt=json&indent=true&facet=true&facet.field=creator_keyword&facet.field=institutionName&facet.field=collectionName&facet.field=decade&facet.field=type_keyword&facet.sort=count&facet.mincount=1&facet.limit=-1)
 
+### Member Institution Page details
+
 New fields added to solr for corresponding columns in https://docs.google.com/spreadsheets/d/1cAxYjP10QGlcVPkhvT8SiKZcZ0dmjH056jb-rVUHswc/edit#gid=0
 
 * prrla_member_title
