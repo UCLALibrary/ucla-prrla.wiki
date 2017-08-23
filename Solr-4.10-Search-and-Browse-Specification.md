@@ -65,15 +65,19 @@ New fields added to solr for corresponding columns in https://docs.google.com/sp
 * prrla_member_latitude
 * prrla_member_longitude
 
-This is how it looks in solr 
+This is how it looks in solr :
+
 http://test-solr.library.ucla.edu/solr/prrla/select?q=prrla_member_title:*&wt=json&indent=true
 
-For institutions list
+For institutions list:
+
 
 you can get the list from the facet filed prrla_member_title
+
 http://test-solr.library.ucla.edu/solr/prrla/select?q=prrla_member_title:*&rows=0&wt=json&indent=true&facet=true&facet.field=prrla_member_title
 
 or from the docs field
+
 http://test-solr.library.ucla.edu/solr/prrla/select?q=prrla_member_title:*&fl=prrla_member_title&rows=40&wt=json&indent=true
 
 Once the user is on individual Member Institution page
