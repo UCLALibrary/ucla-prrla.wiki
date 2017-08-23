@@ -64,10 +64,26 @@ New fields added to solr for corresponding columns in https://docs.google.com/sp
 * prrla_member_website
 * prrla_member_latitude
 * prrla_member_longitude
+
+This is how it looks in solr 
+http://test-solr.library.ucla.edu/solr/prrla/select?q=prrla_member_title:*&wt=json&indent=true
+
+For institutions list
+
+you can get the list from the facet filed prrla_member_title
+http://test-solr.library.ucla.edu/solr/prrla/select?q=prrla_member_title:*&rows=0&wt=json&indent=true&facet=true&facet.field=prrla_member_title
+
+or from the docs field
+http://test-solr.library.ucla.edu/solr/prrla/select?q=prrla_member_title:*&fl=prrla_member_title&rows=40&wt=json&indent=true
+
+Once the user is on individual Member Institution page
+The member details can be pulled with following query
+
+http://test-solr.library.ucla.edu/solr/prrla/select?q=prrla_member_title:%22University%20of%20California%20Los%20Angeles%22&wt=json&indent=true
      
 To get the collection Names for the page that displays above info, simply use following query:
 
- q=institutionName:"prrla_member_title"&rows=-1&facet=true&facet.field=collectioName&facet.sort=count&facet.mincount=1&facet.limit=-1
+http://test-solr.library.ucla.edu/solr/prrla/select?q=institutionName:%22University%20of%20California%20Los%20Angeles%22&rows=-1&facet=true&facet.field=collectionName&facet.sort=count&facet.mincount=1&facet.limit=-1
 
 ### Sorting
 
@@ -81,8 +97,8 @@ title
 "&sort=first_title desc" for descending
 
 date
-"&sort=decade asc" for ascending
-"&sort=decade desc" for descending
+"&sort=sort_decade asc" for ascending
+"&sort=sort_decade desc" for descending
 
 
 
