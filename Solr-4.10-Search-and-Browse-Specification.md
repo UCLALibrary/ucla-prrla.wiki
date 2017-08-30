@@ -112,6 +112,8 @@ To display the thumbnails, use following solr field
 thumbnail_url
 
 if the "thumbnail_url" exists in the solr document, use the url (this is url to images on a web server) in this field for thumbnail display.
+
+
 if "thumbnail_url" does not exists in the solr document , use the default image that Rosalie Lack will provide which will be located with the other images for the site.
 
 
