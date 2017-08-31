@@ -13,6 +13,17 @@
 # Table of contents
 
 > [Search](#search-url)
+>
+> [View Item Record](#view-item-record)
+>
+> [Member Institution Page details](#member-institution-page-details)
+>
+> [Sorting](#sorting)
+>
+> [Thumbnail](#thumbnail)
+
+
+
 
 ### Search URL
 Test url to return results for search result page with data for the left facet fields : http://test-solr.library.ucla.edu/solr/prrla/select?q=*%3A*&wt=json&indent=true&facet=true&facet.field=institutionName&facet.field=collectionName&facet.field=type_keyword&facet.field=creator_keyword&facet.field=decade
