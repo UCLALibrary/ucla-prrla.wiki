@@ -14,6 +14,8 @@
 
 > [Search](#search-url)
 >
+> [Search Results Record Fields](#search-results-record-fields)
+>
 > [View Item Record](#view-item-record)
 >
 > [Member Institution Page details](#member-institution-page-details)
@@ -46,6 +48,73 @@ http://test-solr.library.ucla.edu/solr/prrla/select?q=love&wt=json&indent=true
 [Decade](http://test-solr.library.ucla.edu/solr/prrla/select?q=*%3A*&rows=0&wt=json&indent=true&facet=true&facet.field=decade)
 
 
+### Search Results Record Fields
+
+Say the user searches for  "Carolina mammy" .
+
+The solr query url will be following
+
+http://test-solr.library.ucla.edu/solr/prrla/select?q=Carolina%20mammy&rows=10&start=0&wt=json
+
+The solr doc for one of the item will look like in json format like the example below
+
+ "docs":[  
+         {  
+            "language_keyword":[  
+               "English"
+            ],
+            "title_keyword":[  
+               "Carolina mammy",
+               "Mammy, Mammy I'm hurrying home, I'm tired of roaming, tired of being alone [alternative title]",
+               "Carolina Mammy, I'm longin' for you, Carolina Mammy, I'm lonesome and blue [alternative title]"
+            ],
+            "publisher_keyword":[  
+               "New York",
+               "Leo. Feist, Inc."
+            ],
+            "institutionKey":"ucla",
+            "contributor_keyword":[  
+               "University of California, Los Angeles. Library. Performing Arts Special Collections"
+            ],
+            "identifier_keyword":[  
+               "http://digital2.library.ucla.edu/viewItem.do?ark=21198/zz001gvgvd"
+            ],
+            "decade":[  
+               "1920"
+            ],
+            "date_keyword":[  
+               "1922"
+            ],
+            "description_keyword":[  
+               "C Major",
+               "Al Jolson's big hit in Bombo",
+               "Andante moderato"
+            ],
+            "collectionName":"Archive of Popular American Music",
+            "collectionKey":"apam",
+            "id":"oai:library.ucla.edu:digital2/21198-zz001gvgvd",
+            "institutionName":"University of California, Los Angeles",
+            "rights_keyword":[  
+               "pd"
+            ],
+            "_version_":1579017476154327040
+         }
+         
+]
+
+Some of the fields in solr document are either an array or a string.
+
+Following will define which fields to use to display values for search results fields.
+
+Title : Use either value from first_title , or from title_keyword fields, title_keyword may be a string or an array type, if it is a array use the first string from array
+
+Collection : Use collectionName field value, this field is a string type.
+
+Institution :  Use institutionName field value, this field is also a string type.
+
+Author : Use creator_keyword field value, the value in this field can be a array or a string type. use the first string value if its an array.
+
+Date: Use date_keyword field value, 
 
 ### View Item Record
 
