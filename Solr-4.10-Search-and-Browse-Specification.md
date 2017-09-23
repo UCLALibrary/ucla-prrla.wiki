@@ -185,7 +185,8 @@ Use the values from the solr document given in the response above
 
 All the values from following fields will be displayed if present in the solr document. If the field is of type array all the values will be displayed for it
 
-|solr document fields|UI Elements
+solr document fields|UI Elements
+-----|-----------
 |title_keyword|Title
 |creator_keyword|Author
 |subject_keyword|Subject
