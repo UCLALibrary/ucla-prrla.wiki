@@ -185,24 +185,24 @@ Use the values from the solr document given in the response above
 
 All the values from following fields will be displayed if present in the solr document. If the field is of type array all the values will be displayed for it
 
-solr document fields|UI Elements
-title_keyword|Title
-creator_keyword|Author
-subject_keyword|Subject
-description_keyword|Description
-publisher_keyword|Publisher
-contributor_keyword|Contributor
-date_keyword|Date
-type_keyword|Type
-format_keyword|Format
-identifier_keyword|Identifier,URL
-source_keyword|Source
-language_keyword|Language
-relation_keyword|Relation
-coverage_keyword|Coverage
-rights_keyword|Rights
-institutionName|Institution Name
-collectionName|Collection Name
+|solr document fields|UI Elements
+|title_keyword|Title
+|creator_keyword|Author
+|subject_keyword|Subject
+|description_keyword|Description
+|publisher_keyword|Publisher
+|contributor_keyword|Contributor
+|date_keyword|Date
+|type_keyword|Type
+|format_keyword|Format
+|identifier_keyword|Identifier,URL
+|source_keyword|Source
+|language_keyword|Language
+|relation_keyword|Relation
+|coverage_keyword|Coverage
+|rights_keyword|Rights
+|institutionName|Institution Name
+|collectionName|Collection Name
 
 
 
