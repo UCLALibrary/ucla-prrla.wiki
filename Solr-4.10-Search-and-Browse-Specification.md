@@ -104,23 +104,77 @@ The solr doc for one of the item will look like in json format like the example 
 ]
 ```
 
-Some of the fields in solr document are either an array or a string.
+Some of the fields in solr document are either an array or of string type.
 
 Following will define which fields to use to display values for search results fields.
 
 Title : Use either value from first_title , or from title_keyword fields, title_keyword may be a string or an array type, if it is a array use the first string from array
 
-Collection : Use collectionName field value, this field is a string type.
+Collection : Use collectionName field value, this field is of string type.
 
-Institution :  Use institutionName field value, this field is also a string type.
+Institution :  Use institutionName field value, this field is also of string type.
 
 Author : Use creator_keyword field value, the value in this field can be a array or a string type. use the first string value if its an array.
 
-Date: Use date_keyword field value, 
+Date: Use date_keyword field value, the value in this field can be a array or a string type. use the first string value if its an array.
 
 ### View Item Record
 
 http://test-solr.library.ucla.edu/solr/prrla/select?q=id%3Aoai_3Alibrary.ucla.edu_3Asheetmusic_2FSX102871.xml&wt=json&indent=true
+
+```
+"docs":[  
+   {  
+      "file":"oai_3Alibrary.ucla.edu_3Asheetmusic_2FSX102871.xml",
+      "fileSize":"1408",
+      "fileLastModified":"Wed May 03 22:35:11 PDT 2017",
+      "fileDir":"/opt/xml_content/prrla/dc/ucla/apam",
+      "fileAbsolutePath":"/opt/xml_content/prrla/dc/ucla/apam/oai_3Alibrary.ucla.edu_3Asheetmusic_2FSX102871.xml",
+      "creator_keyword":[  
+         "Bernstein, Elmer [composer]",
+         "Sheldon, Ernie. [lyricist]"
+      ],
+      "source_keyword":[  
+         "SX102871"
+      ],
+      "description_keyword":[  
+         "Portraits of Kirk Douglas, Senta Berger, Frank Sinatra, Yul Brynner, and John Wayne on cover. ",
+         "Moderately [tempo]",
+         "E flat Major [key]"
+      ],
+      "fileName":"oai_3Alibrary.ucla.edu_3Asheetmusic_2FSX102871.xml",
+      "institutionKey":"ucla",
+      "rights_keyword":[  
+         "UCLA Library"
+      ],
+      "collectionKey":"apam",
+      "collectionName":"Archive of Popular American Music ",
+      "publisher_keyword":[  
+         "New York : United Artists Music Co. Inc."
+      ],
+      "institutionName":"University of California Los Angeles",
+      "language_keyword":[  
+         "English"
+      ],
+      "subject_keyword":[  
+         "Portraits",
+         "Middle East"
+      ],
+      "id":"oai_3Alibrary.ucla.edu_3Asheetmusic_2FSX102871.xml",
+      "identifier_keyword":[  
+         "http://digital.library.ucla.edu/apam/librarian?ITEMID=SX102871",
+         "http://digital.library.ucla.edu/apam/librarian?ITEMID=SX102871"
+      ],
+      "title_keyword":[  
+         "Love me true",
+         "Love me true, love sunshine love me rain, love me happy love me pain [first line]"
+      ],
+      "first_title":"Love me true",
+      "_version_":1579081017953615872
+   }
+]
+```
+
 
 ### More examples
 
