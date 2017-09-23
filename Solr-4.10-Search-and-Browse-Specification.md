@@ -15,7 +15,7 @@
 > [Search](#search-url)
 >
 > [Search Results Record Fields](#search-results-record-fields)
->
+>   
 > [View Item Record](#view-item-record)
 >
 > [Member Institution Page details](#member-institution-page-details)
@@ -58,6 +58,7 @@ http://test-solr.library.ucla.edu/solr/prrla/select?q=Carolina%20mammy&rows=10&s
 
 The solr doc for one of the item will look like in json format like the example below
 
+```
  "docs":[  
          {  
             "language_keyword":[  
@@ -101,6 +102,7 @@ The solr doc for one of the item will look like in json format like the example 
          }
          
 ]
+```
 
 Some of the fields in solr document are either an array or a string.
 
