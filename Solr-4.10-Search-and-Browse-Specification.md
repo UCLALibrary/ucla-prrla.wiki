@@ -120,7 +120,12 @@ Date: Use date_keyword field value, the value in this field can be a array or a 
 
 ### View Item Record
 
+This section describes , what fields from the solr document will be shown on the View Details page
+
+Assume, the user clicks on the view details link on the search results page and following solr query is sent to the web server,
 http://test-solr.library.ucla.edu/solr/prrla/select?q=id%3Aoai_3Alibrary.ucla.edu_3Asheetmusic_2FSX102871.xml&wt=json&indent=true
+
+Following is the response for the solr query,
 
 ```
 "docs":[  
@@ -174,6 +179,31 @@ http://test-solr.library.ucla.edu/solr/prrla/select?q=id%3Aoai_3Alibrary.ucla.ed
    }
 ]
 ```
+
+Do not use facets to populate metadata on this page.
+Use the values from the solr document given in the response above
+
+All the values from following fields will be displayed if present in the solr document. If the field is of type array all the values will be displayed for it
+
+solr document fields|UI Elements
+title_keyword|Title
+creator_keyword|Author
+subject_keyword|Subject
+description_keyword|Description
+publisher_keyword|Publisher
+contributor_keyword|Contributor
+date_keyword|Date
+type_keyword|Type
+format_keyword|Format
+identifier_keyword|Identifier,URL
+source_keyword|Source
+language_keyword|Language
+relation_keyword|Relation
+coverage_keyword|Coverage
+rights_keyword|Rights
+institutionName|Institution Name
+collectionName|Collection Name
+
 
 
 ### More examples
