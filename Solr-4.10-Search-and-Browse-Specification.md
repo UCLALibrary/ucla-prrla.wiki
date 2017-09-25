@@ -108,15 +108,15 @@ Some of the fields in solr document are either an array or of string type.
 
 Following will define which fields to use to display values for search results fields.
 
-Title : Use either value from first_title , or from title_keyword fields, title_keyword may be a string or an array type, if it is a array use the first string from array
+**Title** : Use either value from _first_title_ , or from _title_keyword_ fields, title_keyword may be a string or an array type, if it is a array use the first string from array
 
-Collection : Use collectionName field value, this field is of string type.
+**Collection** : Use _collectionName_ field value, this field is of string type.
 
-Institution :  Use institutionName field value, this field is also of string type.
+**Institution** :  Use _institutionName_ field value, this field is also of string type.
 
-Author : Use creator_keyword field value, the value in this field can be a array or a string type. use the first string value if its an array.
+**Author** : Use _creator_keyword_ field value, the value in this field can be a array or a string type. use the first string value if its an array.
 
-Date: Use date_keyword field value, the value in this field can be a array or a string type. use the first string value if its an array.
+**Date**: Use _date_keyword_ field value, the value in this field can be a array or a string type. use the first string value if its an array.
 
 ### View Item Record
 
