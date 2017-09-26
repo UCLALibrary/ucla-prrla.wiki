@@ -106,7 +106,9 @@ The solr doc for one of the item will look like in json format like the example 
 
 Some of the fields in solr document are either an array or of string type.
 
-Following will define which fields to use to display values for search results fields.
+Following will define which 7 fields to use to display values for search results fields. All the rest of fields will be omitted from the solr document for this search result listing.
+
+
 
 **Title** : Use either value from _first_title_ , or from _title_keyword_ fields, title_keyword may be a string or an array type, if it is a array use the first string from array
 
@@ -117,6 +119,11 @@ Following will define which fields to use to display values for search results f
 **Author** : Use _creator_keyword_ field value, the value in this field can be a array or a string type. use the first string value if its an array.
 
 **Date**: Use _date_keyword_ field value, the value in this field can be a array or a string type. use the first string value if its an array.
+
+**View Item Details**: use _id_ field value, this is of string type in solr document.
+
+**View Item At...**: use _identifier_keyword_ value, this could be a sting type or of array type, in either case, check for "http" url in the value.
+
 
 ### View Item Record
 
