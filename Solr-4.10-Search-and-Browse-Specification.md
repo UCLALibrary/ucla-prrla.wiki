@@ -120,9 +120,11 @@ Following will define which 7 fields to use to display values for search results
 
 **Date**: Use _date_keyword_ field value, the value in this field can be a array or a string type. use the first string value if its an array.
 
-**View Item Details**: use _id_ field value, this is of string type in solr document.
+**View Item Details**: use _id_ field value for this link, this is of string type in solr document.
 
-**View Item At...**: use _identifier_keyword_ value, this could be a sting type or of array type, in either case, check for "http" url in the value.
+**View Item At...**: use _identifier_keyword_ value, this could be a of string type or of array type, in either case, check for "http" url in the value.
+
+_If any of the above fields are missing in solr document , do not diaply the labels with n/a values._
 
 
 ### View Item Record
