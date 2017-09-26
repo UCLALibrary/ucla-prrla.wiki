@@ -124,7 +124,7 @@ Following will define which 7 fields to use to display values for search results
 
 **View Item At...**: use _identifier_keyword_ value, this could be a of string type or of array type, in either case, check for "http" url in the value.
 
-_If any of the above fields are missing in solr document , do not diaply the labels with n/a values._
+_If any of the above fields are missing in solr document , do not display the labels with n/a values._
 
 
 ### View Item Record
@@ -195,7 +195,7 @@ Use the values from the solr document given in the response above
 
 All the values from following fields will be displayed if present in the solr document. If the field is of type array all the values will be displayed for it
 
-solr document fields|UI Elements
+solr document fields|UI Elements Labels
 -----|-----------
 |title_keyword|Title
 |creator_keyword|Author
@@ -215,6 +215,8 @@ solr document fields|UI Elements
 |institutionName|Institution Name
 |collectionName|Collection Name
 
+
+_If any of the above fields are missing in solr document , do not display the labels with n/a values._
 
 
 ### More examples
