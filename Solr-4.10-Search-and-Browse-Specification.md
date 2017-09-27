@@ -133,7 +133,7 @@ This section describes , what fields from the solr document will be shown on the
 
 Assume, the user clicks on the view details link on the search results page and following solr query is sent to the web server,
 
-http://test-solr.library.ucla.edu/solr/prrla/select?q=id%3Aoai_3Alibrary.ucla.edu_3Asheetmusic_2FSX102871.xml&wt=json&indent=true
+http://test-solr.library.ucla.edu/solr/prrla/select?q=id%3Aoai_3Alibrary.ucla.edu_3Asheetmusic_2FSX102871.xml&wt=json&indent=true&fl=*_keyword,collectionName,institutionName
 
 Following is the response for the solr query,
 
